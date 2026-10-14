@@ -16,7 +16,7 @@ buyer sets up in their own accounts: Vercel (hosting), Supabase (login and datab
 2. Remove the `.env.local` file from any copy you send. Check `git log` for accidentally committed secrets.
 3. Delete or export real user data. The buyer should not inherit people's private conversations without a privacy-policy basis to do so.
 4. Transfer the domain, if one is included.
-5. Sign a short asset purchase agreement that states what is being sold (code, character, brand, domain), the price, and that you are the owner of the character and the code. There is no license file in this repo on purpose. Pick the terms with a lawyer.
+5. Sign a short asset purchase agreement that states what is being sold (code, character, brand, domain), the price, and that you are the owner of the character and the code. The repo currently carries an MIT license (added when the GitHub repo was created). MIT lets anyone copy, use, and sell the code for free, so before you sell, make the GitHub repo private and replace or remove that license with terms a lawyer picks.
 6. Disclose that the app was built with AI assistance (Claude), and that the character is an original creation.
 
 ## Honest list of what is not done yet
