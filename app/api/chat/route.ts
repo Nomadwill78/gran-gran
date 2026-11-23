@@ -16,7 +16,7 @@ const MAX_CHARS = 2000;
 type Msg = { role: "user" | "assistant"; content: string };
 
 export async function POST(req: NextRequest) {
-  const supabase = createClient();
+  const supabase = await createClient();
   const {
     data: { user },
   } = await supabase.auth.getUser();
@@ -150,3 +150,4 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: "Gran Gran is unavailable" }, { status: 502 });
   }
 }
+

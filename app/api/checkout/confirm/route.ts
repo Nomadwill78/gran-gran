@@ -7,7 +7,7 @@ export const runtime = "nodejs";
 
 // Called when the person returns from Stripe, so they don't wait on the webhook.
 export async function POST(req: NextRequest) {
-  const supabase = createClient();
+  const supabase = await createClient();
   const {
     data: { user },
   } = await supabase.auth.getUser();
@@ -39,3 +39,4 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ paid: false });
   }
 }
+
